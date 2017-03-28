@@ -1,4 +1,4 @@
 Contents
 ========
 + [Home](.)
-+ [Meeting minutes](./#Meeting-Minutes)
++ [Meeting minutes](./Meeting-Minutes)
